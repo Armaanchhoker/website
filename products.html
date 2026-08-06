@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="cards.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<button id="topBtn">↑</button>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">DummyJSON Dashboard</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="users.html">Users</a></li>
+            <li><a href="products.html" class="active">Products</a></li>
+            <li><a href="carts.html">Carts</a></li>
+            <li><a href="quotes.html">Quotes</a></li>
+        </ul>
+
+        <div class="menu-btn" id="menuBtn">☰</div>
+    </nav>
+
+    <div id="loader" class="loader"></div>
+
+    <section class="container">
+
+        <h1 style="margin:30px 0;">Products</h1>
+
+        <div class="controls">
+
+            <input type="text" id="search" placeholder="Search Product">
+
+            <select id="category">
+                <option value="all">All Categories</option>
+                <option value="beauty">Beauty</option>
+                <option value="furniture">Furniture</option>
+                <option value="groceries">Groceries</option>
+                <option value="smartphones">Smartphones</option>
+                <option value="laptops">Laptops</option>
+            </select>
+
+            <select id="sort">
+                <option value="">Sort Price</option>
+                <option value="low">Low → High</option>
+                <option value="high">High → Low</option>
+            </select>
+
+        </div>
+
+        <div id="productsContainer" class="card-container"></div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 DummyJSON Dashboard</p>
+        <p>Made with HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="products.js"></script>
+    <script src="main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quotes</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="cards.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<button id="topBtn">↑</button>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">DummyJSON Dashboard</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="users.html">Users</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="carts.html">Carts</a></li>
+            <li><a href="quotes.html" class="active">Quotes</a></li>
+        </ul>
+
+        <div class="menu-btn" id="menuBtn">☰</div>
+
+    </nav>
+    <div id="loader" class="loader"></div>
+
+    <section class="container">
+
+        <h1 style="margin:30px 0;">Quotes</h1>
+
+        <div class="controls">
+
+            <input type="text" id="search" placeholder="Search Author">
+
+            <select id="sort">
+                <option value="">Sort Author</option>
+                <option value="az">A-Z</option>
+                <option value="za">Z-A</option>
+            </select>
+
+        </div>
+
+        <div id="quotesContainer" class="card-container"></div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 DummyJSON Dashboard</p>
+        <p>Made with HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="quotes.js"></script>
+    <script src="main.js"></script>
+
+</body>
+
+</html>

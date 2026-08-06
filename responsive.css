@@ -1,0 +1,61 @@
+@media(max-width:768px){
+
+.nav-links{
+    display:none;
+    flex-direction:column;
+    position:absolute;
+    top:70px;
+    left:0;
+    width:100%;
+    background:#66BB6A;
+    padding:20px 0;
+    text-align:center;
+}
+
+.nav-links.show{
+    display:flex;
+}
+
+.menu-btn{
+    display:block;
+}
+
+}
+
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:35px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.controls{
+
+flex-direction:column;
+
+}
+
+.controls input,
+.controls select{
+
+width:100%;
+
+}
+
+.card-container{
+
+grid-template-columns:1fr;
+
+}
+
+footer{
+
+padding:20px;
+
+}
+
+}

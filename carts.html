@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Carts</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="navbar.css">
+<link rel="stylesheet" href="cards.css">
+<link rel="stylesheet" href="footer.css">
+<link rel="stylesheet" href="responsive.css">
+
+</head>
+
+<button id="topBtn">↑</button>
+<body>
+
+<nav class="navbar">
+
+<div class="logo">DummyJSON Dashboard</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="users.html">Users</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="carts.html" class="active">Carts</a></li>
+<li><a href="quotes.html">Quotes</a></li>
+</ul>
+
+<div class="menu-btn" id="menuBtn">☰</div>
+
+</nav>
+<div id="loader" class="loader"></div>
+
+<section class="container">
+
+<h1 style="margin:30px 0;">Carts</h1>
+
+<div class="controls">
+
+<input type="number" id="search" placeholder="Search User ID">
+
+<select id="sort">
+<option value="">Sort Price</option>
+<option value="low">Lowest Price</option>
+<option value="high">Highest Price</option>
+</select>
+
+</div>
+
+<div id="cartsContainer" class="card-container"></div>
+
+</section>
+
+<footer>
+<p>© 2026 DummyJSON Dashboard</p>
+<p>Made with HTML, CSS & JavaScript</p>
+</footer>
+
+<script src="carts.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
